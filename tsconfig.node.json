@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "composite": true,             /* Çakışmayı gideren zorunlu ayar */
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2020",
+    "strict": true,
+    "esModuleInterop": true,
+    
+    /* ÖNEMLİ: Bu dosya sadece ayar amaçlıdır, kod yaymayacağız */
+    "skipLibCheck": true,
+    "noEmit": false /* noEmit: true hatasını gidermek için false yaptık */
+  },
+  "include": [
+    "vite.config.ts"
+  ]
+}

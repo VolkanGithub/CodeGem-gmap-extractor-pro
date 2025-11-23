@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "G-Map Lead Extractor Pro",
+  "version": "1.0.0",
+  "description": "Professional Lead Generation Tool for Google Maps.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.google.com/*",
+    "https://*.google.com.tr/*",
+    "https://*.google.de/*",
+    "https://*.google.co.uk/*",
+    "https://*.google.co.jp/*",
+    "https://*.google.fr/*",
+    "https://*.google.it/*",
+    "https://*.google.es/*",
+    "https://*.google.ca/*",
+    "https://*.google.com.br/*",
+    "https://*.google.co.in/*",
+    "https://*.google.ru/*",
+    "https://*.google.com.au/*"
+  ],
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "G-Map Extractor"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.google.com/maps/*",
+        "https://*.google.com.tr/maps/*",
+        "https://*.google.de/maps/*",
+        "https://*.google.co.uk/maps/*",
+        "https://*.google.co.jp/maps/*",
+        "https://*.google.fr/maps/*",
+        "https://*.google.it/maps/*",
+        "https://*.google.es/maps/*",
+        "https://*.google.ca/maps/*",
+        "https://*.google.com.br/maps/*",
+        "https://*.google.co.in/maps/*",
+        "https://*.google.ru/maps/*",
+        "https://*.google.com.au/maps/*"
+      ],
+      "js": [
+        "assets/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

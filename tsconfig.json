@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",              /* Güncel ve sadeleştirilmiş tarama hedefi */
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"], /* Sadece temiz ve güncel lib değerleri */
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    
+    /* CHROME FIX: Global 'chrome' objesinin tanınması için eklendi */
+    "types": ["chrome"] 
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "./tsconfig.node.json" }
+  ]
+}
